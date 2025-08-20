@@ -1,0 +1,76 @@
+{
+  "question_templates": [
+    {
+      "type": "case_study_analysis",
+      "template": "You are presented with the following case: {case_description}. Based on this scenario, answer the following: {questions}.",
+      "expected_structure": [
+        "Introduction (summarize the case in your own words)",
+        "Identification of key issues",
+        "Application of relevant concepts/theories",
+        "Critical evaluation and reasoning",
+        "Conclusion (recommended solution or insight)"
+      ],
+      "evaluation_criteria": [
+        "Depth of analysis",
+        "Use of evidence/examples",
+        "Clarity of argument",
+        "Originality of thought",
+        "Structure and coherence"
+      ],
+      "expected_length": "800-1200 words"
+    },
+    {
+      "type": "data_interpretation",
+      "template": "Analyze the following dataset/graph: {data_description}. Answer the following: {questions}.",
+      "expected_structure": [
+        "Data summary (identify trends and patterns)",
+        "Interpretation of findings",
+        "Application of statistical/mathematical tools",
+        "Implications of results",
+        "Limitations and further exploration"
+      ],
+      "evaluation_criteria": [
+        "Accuracy of interpretation",
+        "Correct application of tools",
+        "Logical reasoning",
+        "Clarity of explanation"
+      ],
+      "expected_length": "500-800 words"
+    },
+    {
+      "type": "comparative_essay",
+      "template": "Compare and contrast {concept1} and {concept2} in terms of {criteria}.",
+      "expected_structure": [
+        "Introduction (set context and thesis)",
+        "Point-by-point comparison",
+        "Critical evaluation of similarities and differences",
+        "Conclusion with synthesis and judgment"
+      ],
+      "evaluation_criteria": [
+        "Depth of comparison",
+        "Balance in discussion",
+        "Critical insight",
+        "Quality of writing"
+      ],
+      "expected_length": "700-1000 words"
+    },
+    {
+      "type": "problem_solving_project",
+      "template": "You are tasked with solving the following real-world problem: {problem_description}. Propose a structured solution with justifications.",
+      "expected_structure": [
+        "Problem definition",
+        "Analysis of causes",
+        "Proposed solution (step-by-step)",
+        "Evaluation of feasibility",
+        "Potential challenges and mitigation strategies"
+      ],
+      "evaluation_criteria": [
+        "Creativity and practicality",
+        "Evidence-based justification",
+        "Clarity of steps",
+        "Critical thinking"
+      ],
+      "expected_length": "1000-1500 words"
+    }
+  ]
+}
